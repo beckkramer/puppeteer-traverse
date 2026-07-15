@@ -18,13 +18,14 @@
     "example": "tsx examples/screenshots.ts",
     "build": "tsc",
     "clean": "rm -r dist",
-    "test": "jest --coverage",
+    "test": "jest ./src --coverage",
     "setup-commits": "cp scripts/prepare-commit-msg .git/hooks/",
     "semantic-release": "semantic-release"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.5",
     "@eslint/js": "^10.0.1",
+    "@jest/globals": "^30.4.1",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/commit-analyzer": "^10.0.1",
     "@semantic-release/git": "^10.0.1",
@@ -44,10 +45,10 @@
     "jest": "^30.4.2",
     "prettier": "^3.8.3",
     "semantic-release": "^25.0.3",
-    "ts-jest": "^29.4.9",
+    "ts-jest": "^29.4.11",
     "tslint-config-prettier": "^1.18.0",
     "tsx": "^4.21.0",
-    "typescript": "^5.1.6"
+    "typescript": "^5.9.3"
   },
   "config": {
     "commitizen": {
