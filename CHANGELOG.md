@@ -1,3 +1,10 @@
+## [1.0.12](https://github.com/beckkramer/puppeteer-traverse/compare/v1.0.11...v1.0.12) (2026-07-15)
+
+
+### Bug Fixes
+
+* addresses issue where all paths were appended with '/' ([2d257b6](https://github.com/beckkramer/puppeteer-traverse/commit/2d257b6a9a6d5bc1ccee7c6c467331f93c2d14a6))
+
 ## [1.0.11](https://github.com/beckkramer/puppeteer-traverse/compare/v1.0.10...v1.0.11) (2026-05-26)
 
 
