@@ -39,7 +39,7 @@ export const getDestinationPage = async (options: {
 }): Promise<Page> => {
   const { errorContent, loadOptions, path, page, rootUrl } = options;
 
-  let fullUrl = `${rootUrl}/${path}/`;
+  let fullUrl = `${rootUrl}/${path}`;
 
   // Skips the // after http:// or https://, and checks the path for
   // any // in the event a path had an unexpected leading or trailing /
